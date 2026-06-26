@@ -1,16 +1,44 @@
-# React + Vite
+# Frontend Internship Tasks - React Web Apps
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains a collection of React applications developed as part of the frontend internship assignment. The project showcases client-side routing, state management with React Hooks, API integration via RapidAPI, and responsive styling using Tailwind CSS.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+### 1. 🌐 Text Translator Application
+A real-time translation tool that converts English input strings into a language of your choice.
+* **API Integration:** Powered by **RapidAPI** (Translation API).
+* **Styling:** Styled completely with **Tailwind CSS** for a clean, responsive UI.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 2. 🔀 Random String Generator
+A utility application designed to generate random strings based on custom criteria.
+* **Core Hooks Utilized:** * `useState` for managing string configurations and output.
+  * `useCallback` for optimizing generator functions and preventing unnecessary re-renders.
+  * `useEffect` for triggering generations based on side effects or initial load.
 
-## Expanding the ESLint configuration
+### 3. 🛣️ Client-Side Routing
+Smooth page transitions managed securely without full page reloads.
+* **Library:** `react-router-dom`
+* **Implementation:** Standard routing architecture featuring pages for each task and a fallback **404 Not Found** page.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend Library:** React (Vite)
+* **Styling:** Tailwind CSS
+* **Routing:** React Router DOM
+* **API Client:** Axios / Fetch API
+* **Deployment & Version Control:** Git & GitHub
+
+---
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/devrkumawat/Frontend-Internship.git](https://github.com/devrkumawat/Frontend-Internship.git)
+   cd Frontend-Internship
